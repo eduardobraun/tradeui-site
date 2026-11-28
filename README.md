@@ -3,7 +3,7 @@
 Public generated WebAssembly artifacts for the TradeUI market-surveillance
 workstation.
 
-Live site: <https://eduardobraun.github.io/tradeui-site/>
+Live site: <https://the.unsigned.one/tradeui-site/>
 
 The application source is maintained in a private repository. This repository
 contains only the built static site and the GitHub Pages deployment workflow.
