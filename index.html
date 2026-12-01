@@ -7,8 +7,8 @@
     <base href="/tradeui-site/" />
     
 <script type="module">
-import init, * as bindings from '/tradeui-site/tradeui-6cf94c1f0f3c1d6.js';
-const wasm = await init({ module_or_path: '/tradeui-site/tradeui-6cf94c1f0f3c1d6_bg.wasm' });
+import init, * as bindings from '/tradeui-site/tradeui-bfaa6fdc43a742f2.js';
+const wasm = await init({ module_or_path: '/tradeui-site/tradeui-bfaa6fdc43a742f2_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -56,7 +56,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
         opacity: 0.8;
       }
     </style>
-  <link rel="modulepreload" href="/tradeui-site/tradeui-6cf94c1f0f3c1d6.js" crossorigin="anonymous" integrity="sha384-mVEM9ZB5Xi/dozU4vihDVoChXJhnPn0/7+w034Oa2llCA/2KFBL6tIhL+W9WtJn5"><link rel="preload" href="/tradeui-site/tradeui-6cf94c1f0f3c1d6_bg.wasm" crossorigin="anonymous" integrity="sha384-T+fjHfE59sgh1SfuZqYWHGKCFDioPTAGw+XorgVDcdPaBwlTW8JmE1qorj5cbCfP" as="fetch" type="application/wasm"></head>
+  <link rel="modulepreload" href="/tradeui-site/tradeui-bfaa6fdc43a742f2.js" crossorigin="anonymous" integrity="sha384-ryJorhqPNOsAbzOLhExDLL5ZjJX3qYvh4eoJGQSBa2fMZYo1O+OHB/2qfzHhTwZE"><link rel="preload" href="/tradeui-site/tradeui-bfaa6fdc43a742f2_bg.wasm" crossorigin="anonymous" integrity="sha384-eVcd5g9uD68NfyGX1RRVgQTD23Z7brSA3mvEqdgIi5SIP8vmDdEWuRYEJSB4PwoV" as="fetch" type="application/wasm"></head>
   <body>
     <canvas id="the_canvas_id"></canvas>
     <div id="loading_text">Loading TradeUI…</div>
